@@ -1,3 +1,15 @@
+numpy==1.23.5
+scipy==1.10.1
+protobuf==3.19.6
+jax==0.4.6
+jaxlib==0.4.6
+flax==0.5.0
+tensorflow==2.11.0
+tensorflow-datasets==4.8.3
+optax==0.1.4
+dm-haiku
+tensorflow-privacy
+ml-collections
 absl-py>=1.0.0
 clu>=0.0.6
 tqdm>=4.63.0
